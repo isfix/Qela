@@ -1,0 +1,18 @@
+interface:
+  display_name: "Qela"
+  short_description: "Connect and edit local Qela video projects"
+  brand_color: "#7C3AED"
+  icon_small: "./assets/qela-icon.png"
+  icon_large: "./assets/qela-icon.png"
+  default_prompt: "Use $qela to connect to Qela and inspect the selected video project."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "qela"
+      description: "Qela local editor MCP server"
+      transport: "streamable_http"
+      url: "http://localhost:5199/api/external-mcp/mcp"
+
+policy:
+  allow_implicit_invocation: true

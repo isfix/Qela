@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "qela": {
+      "type": "http",
+      "url": "http://127.0.0.1:5199/api/external-mcp/mcp",
+      "headers": {
+        "x-qela-mcp-client": "claude-code",
+        "x-qela-mcp-surface": "external"
+      }
+    }
+  }
+}
